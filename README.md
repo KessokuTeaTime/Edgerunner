@@ -23,13 +23,12 @@ which can be configured easily by in-game commands.
 
 To **enable** the feature, run:
 ```
-/gamerule edgerunner true
+/gamerule edgerunner:enabled true
 ```
 And to **disable** it, run:
 ```
-/gamerule edgerunner false
+/gamerule edgerunner:enabled false
 ```
-
 ## License
 
 **Edgerunner** is licensed under the **[GNU General Public License v3.](LICENSE)**

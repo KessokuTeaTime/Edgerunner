@@ -2,9 +2,8 @@
   "schemaVersion": 1,
   "id": "edgerunner",
   "version": "${version}",
-
-  "name": "${display.name.get()}",
-  "description": "Bring the block-edge features back! (MC-1133)",
+  "name": "${displayName}",
+  "description": "Restore block-edge movement with a game rule.",
   "authors": [
     "Kessoku Tea Time",
     "KrLite"
@@ -14,25 +13,22 @@
     "sources": "https://github.com/KessokuTeaTime/Edgerunner",
     "issues": "https://github.com/KessokuTeaTime/Edgerunner/issues"
   },
-
-  "license": "GPL-3.0",
+  "license": "GPL-3.0-only",
   "icon": "assets/edgerunner/icon.png",
-
   "environment": "*",
   "entrypoints": {
-    "main": [
-      "band.kessokuteatime.edgerunner.Edgerunner"
+    "main": ["band.kessokuteatime.edgerunner.fabric.EdgerunnerFabric"],
+    "client": [
+      "band.kessokuteatime.edgerunner.fabric.EdgerunnerClient"
     ]
   },
   "mixins": [
     "edgerunner.mixins.json"
   ],
-
   "depends": {
-    "fabricloader": "*",
-    "fabric-api": "*",
-    "minecraft": ">=1.20-alpha.23.18.a"
-  },
-  "suggests": {
+    "fabricloader": ">=${fabricLoaderVersion}",
+    "fabric-api": ">=${fabricApiVersion}",
+    "minecraft": "${fabricMinecraftVersionRange}",
+    "java": ">=${javaVersion}"
   }
 }
